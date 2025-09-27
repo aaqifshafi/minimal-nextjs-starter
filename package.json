@@ -7,10 +7,10 @@
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint",
-    "prepare": "husky install",
-    "lint-staged": {
-      "*.{js,ts,tsx,css,md}": "prettier --write"
-    }
+    "prepare": "husky install"
+  },
+  "lint-staged": {
+    "*.{js,ts,tsx,css,md}": "prettier --write"
   },
   "dependencies": {
     "clsx": "^2.1.1",
